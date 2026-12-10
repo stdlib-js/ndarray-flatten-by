@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-08)
+## Unreleased (2026-12-10)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`0cb5f65`](https://github.com/stdlib-js/stdlib/commit/0cb5f6598f25a6652972198e0483b1a2626ba3e0) - constrain output dtype against the output element type [(#12630)](https://github.com/stdlib-js/stdlib/pull/12630)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`0cb5f65`](https://github.com/stdlib-js/stdlib/commit/0cb5f6598f25a6652972198e0483b1a2626ba3e0) - **fix:** constrain output dtype against the output element type [(#12630)](https://github.com/stdlib-js/stdlib/pull/12630) _(by Philipp Burckhardt)_
 -   [`b2c57cc`](https://github.com/stdlib-js/stdlib/commit/b2c57ccf2c715eb0d1711b4240e38e03957fb2c4) - **docs:** add missing comments [(#17244)](https://github.com/stdlib-js/stdlib/pull/17244) _(by Philipp Burckhardt)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`4c3829b`](https://github.com/stdlib-js/stdlib/commit/4c3829b6cd5973e47ffe7c3b5a88ed1bfb7c63f6) - **chore:** propagate recent develop fixes to sibling packages [(#12558)](https://github.com/stdlib-js/stdlib/pull/12558) _(by Philipp Burckhardt)_
